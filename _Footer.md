@@ -1,1 +1,1 @@
-# [Docs](https://docs.iimg.ml)
+# [Discord Server](https://dsc.gg/oggys)
