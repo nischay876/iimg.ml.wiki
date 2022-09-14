@@ -1,7 +1,7 @@
-Welcome to the iimg.ml wiki!
+# Welcome to the iimg.ml wiki!
 
-## https://docs.iimg.ml
-## https://docs.iimg.ml/customizations
-## https://docs.iimg.ml/custom-domain
-## https://docs.iimg.ml/features-and-limits
-## https://docs.iimg.ml/about
+### https://docs.iimg.ml
+### https://docs.iimg.ml/customizations
+### https://docs.iimg.ml/custom-domain
+### https://docs.iimg.ml/features-and-limits
+### https://docs.iimg.ml/about
